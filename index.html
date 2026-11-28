@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arantes LUMEN Chat — Kiroween 2026</title>
+<meta name="description" content="One unified intelligence, four specialist models. A working demo console for the Kiroween 2026 Frankenstein entry. Runs entirely in your browser.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="sigil" id="sigil" aria-hidden="true">Ω</span>
+    <div>
+      <h1>ARANTES <span class="lumen">LUMEN</span></h1>
+      <p class="sub">Four models. One unified intelligence. <span id="spooky-word"></span></p>
+    </div>
+  </div>
+  <div class="toggles">
+    <button id="briefing-toggle" type="button" aria-pressed="false" title="Format answers as a short briefing">Briefing</button>
+    <button id="theme-toggle" type="button" aria-pressed="false" title="Halloween theme">🎃 Theme</button>
+  </div>
+</header>
+
+<main>
+  <section class="models" aria-label="Choose a model">
+    <button class="model-tab active" data-model="AUTO" type="button">Auto · LUMEN routes</button>
+    <button class="model-tab" data-model="NOVA" type="button">NOVA · fast</button>
+    <button class="model-tab" data-model="VAST" type="button">VAST · deep</button>
+    <button class="model-tab" data-model="ORACLE" type="button">ORACLE · math</button>
+    <button class="model-tab" data-model="HALO" type="button">HALO · senses</button>
+  </section>
+
+  <section id="chat" class="chat" aria-live="polite" aria-label="Conversation"></section>
+
+  <section class="composer">
+    <div class="actions-row">
+      <button id="compare-btn" type="button" title="Ask all four models the same question">Compare all four</button>
+      <button id="voice-btn" type="button" title="Speak your message">🎤 Speak</button>
+      <button id="export-btn" type="button" title="Download the conversation as Markdown">Export .md</button>
+      <button id="clear-btn" type="button" title="Clear the conversation">Clear</button>
+    </div>
+    <form id="composer-form">
+      <label class="sr-only" for="input">Message Arantes</label>
+      <input id="input" type="text" placeholder="Ask anything — try &quot;what is 15% of 200&quot; or &quot;tell me about the four models&quot;" autocomplete="off" enterkeyhint="send">
+      <button id="send-btn" type="submit">Send</button>
+    </form>
+    <p id="voice-note" class="hint" hidden></p>
+  </section>
+</main>
+
+<footer>
+  <p>Demo brain: routing, math, and answers run entirely in your browser. No cloud model, no account, no data leaves your device.</p>
+  <p>Built for Kiroween 2026 (Frankenstein) with Kiro's spec-driven workflow — steering and specs live in <code>/.kiro</code>. MIT licensed.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

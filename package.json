@@ -1,0 +1,1 @@
+{"description":"Arantes LUMEN Chat — one unified intelligence, four specialist models. Kiroween 2026 Frankenstein entry.","license":"MIT","name":"arantes-chat","private":true,"scripts":{"start":"python3 -m http.server 8000","test":"node --test tests/lumen.test.js"},"type":"module","version":"1.0.0"}

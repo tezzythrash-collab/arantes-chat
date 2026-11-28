@@ -1,0 +1,4 @@
+# Never ignore /.kiro — the Kiroween rules require it at the repo root.
+node_modules/
+.DS_Store
+*.log
